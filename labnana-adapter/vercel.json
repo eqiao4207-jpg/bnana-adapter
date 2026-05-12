@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/v1/models",
+      "destination": "/api/models"
+    },
+    {
+      "source": "/v1/images/generations",
+      "destination": "/api/images"
+    }
+  ]
+}
